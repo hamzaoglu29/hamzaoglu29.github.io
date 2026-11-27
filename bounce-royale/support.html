@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14182E">
+  <title>Support — Bounce Royale: Merge Arena</title>
+  <style>
+    :root {
+      --bg: #11162B;
+      --card: #1C2342;
+      --border: #404E80;
+      --gold: #FFD447;
+      --text: #EDF2FF;
+      --muted: #B6C2E2;
+      --accent: #63E6BE;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #232D57 0%, var(--bg) 62%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 56px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand { font-size: 22px; font-weight: 900; color: var(--gold); letter-spacing: 0.4px; }
+    .nav { display: flex; gap: 10px; flex-wrap: wrap; }
+    .pill {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .pill.active { border-color: var(--gold); color: var(--gold); }
+    .card {
+      background: rgba(28, 35, 66, 0.92);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 32px rgba(6, 9, 22, 0.45);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; color: var(--gold); }
+    h2 { margin: 20px 0 8px; font-size: 18px; color: var(--accent); }
+    p, li { font-size: 15px; color: var(--text); }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #5FE896 0%, #1DA158 100%);
+      color: #0D1F15;
+      font-weight: 900;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    .faq-q { font-weight: 800; color: #FFF2C2; margin-top: 14px; margin-bottom: 4px; }
+    a { color: var(--gold); }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 26px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">BOUNCE ROYALE: MERGE ARENA</div>
+      <div class="nav">
+        <button id="btn-en" class="pill active" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-tr" class="pill" type="button" onclick="setLang('tr')">Türkçe</button>
+        <a class="pill" href="./privacy.html">Privacy Policy / Gizlilik</a>
+      </div>
+    </header>
+
+    <main id="lang-en" class="card">
+      <h1>Player Support</h1>
+      <p>Need help with <strong>Bounce Royale: Merge Arena</strong>, found a bug, or have feedback to share? We read every message and respond as quickly as possible.</p>
+      <a class="cta" href="mailto:limnichegames@gmail.com?subject=Bounce%20Royale%20Support">Email Support: limnichegames@gmail.com</a>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-q">How do I merge Gadgets in the arena?</div>
+      <p>Buy or collect two identical Gadgets of the same level, then drag one onto the other (on the workbench or directly on an arena pedestal) to fuse them into a stronger higher-tier Gadget. Adjacent Gadgets in the arena also form glowing Synergy Links (+18% power per link)!</p>
+
+      <div class="faq-q">How is my progress saved?</div>
+      <p>Your campaign stars, Kingdom buildings, Talents, Weapons, and active mid-run checkpoints save automatically on your device. No account or internet connection is required to play.</p>
+
+      <div class="faq-q">How can I switch between English and Turkish?</div>
+      <p>Open <strong>Settings</strong> (gear icon in the top-right corner) and tap <strong>ENGLISH</strong> or <strong>TÜRKÇE</strong> to switch languages immediately.</p>
+
+      <div class="faq-q">How do I manage ad privacy or reset my progress?</div>
+      <p>Open <strong>Settings</strong> to access Privacy Policy, Support, Ad Privacy preferences (in eligible regions), or the two-step Reset Progress option.</p>
+
+      <h2>Bug Reports</h2>
+      <p>When emailing <a href="mailto:limnichegames@gmail.com">limnichegames@gmail.com</a>, please include your device model (e.g., iPhone 16 Pro / iPad), iOS version, and a brief description of what happened.</p>
+    </main>
+
+    <main id="lang-tr" class="card hidden">
+      <h1>Oyuncu Desteği</h1>
+      <p><strong>Bounce Royale: Merge Arena</strong> ile ilgili yardıma mı ihtiyacınız var, bir hata mı buldunuz veya öneriniz mi var? Her mesajı özenle okuyup en kısa sürede yanıtlıyoruz.</p>
+      <a class="cta" href="mailto:limnichegames@gmail.com?subject=Bounce%20Royale%20Destek">Destek E-postası: limnichegames@gmail.com</a>
+
+      <h2>Sıkça Sorulan Sorular</h2>
+      <div class="faq-q">Arenadaki Düzenekleri nasıl birleştiririm?</div>
+      <p>Aynı tür ve aynı seviyedeki iki Düzeneği üst üste sürükleyerek (tezgâhta veya doğrudan arenadaki yuvalarda) daha güçlü bir üst seviyeye birleştirebilirsiniz. Arenada yan yana duran Düzenekler ayrıca Sinerji Bağı kurarak ekstra güç kazandırır!</p>
+
+      <div class="faq-q">İlerlemem nasıl kaydedilir?</div>
+      <p>Bölüm yıldızlarınız, Krallık binalarınız, Yetenekleriniz, Silahlarınız ve devam eden tur kayıtlarınız cihazınızda otomatik olarak saklanır. Oynamak için hesap veya internet bağlantısı gerekmez.</p>
+
+      <div class="faq-q">Oyun dilini nasıl değiştiririm?</div>
+      <p>Sağ üst köşedeki <strong>Ayarlar</strong> (dişli simgesi) menüsünden tek dokunuşla <strong>TÜRKÇE</strong> veya <strong>ENGLISH</strong> seçebilirsiniz.</p>
+
+      <div class="faq-q">Reklam gizliliği veya ilerleme sıfırlama nereden yapılır?</div>
+      <p><strong>Ayarlar</strong> menüsünün alt kısmından Gizlilik Politikası, Destek, Reklam İzni (ilgili bölgelerde) ve iki adımlı İlerlemeyi Sıfırla seçeneklerine ulaşabilirsiniz.</p>
+
+      <h2>Hata Bildirimi</h2>
+      <p><a href="mailto:limnichegames@gmail.com">limnichegames@gmail.com</a> adresine yazarken cihaz modelinizi (ör. iPhone / iPad), iOS sürümünüzü ve sorunun kısa açıklamasını eklemeniz çözüm sürecini hızlandırır.</p>
+    </main>
+
+    <footer>&copy; 2026 Mustafa Hamzaoğlu &nbsp;•&nbsp; Bounce Royale: Merge Arena</footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('lang-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('tr')) setLang('tr');
+  </script>
+</body>
+</html>
